@@ -1,5 +1,10 @@
 ## Changelog
 
+#### 5.25.0 - 22 Dec 2026
+- Added in-app user guidance for incompatible devices, unsupported orientation and modes for foldable devices and tablets on Android 17.
+- Bug fixes: Fixed button contrast and text readability issues on document chip scan screens.
+- Crash Fixes: Resolved background crashes to ensure a smoother, more reliable identification session.
+
 #### 5.24.1 - 20 Nov 2026
 - Fixed incorrect display of NFC success animation when using unsupported cards.
 - Improved visibility and contrast of the Quit button on the NFC screen.
